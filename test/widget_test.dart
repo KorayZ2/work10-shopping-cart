@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:work09_shopping_cart/models/product.dart';
-import 'package:work09_shopping_cart/providers/cart_provider.dart';
-import 'package:work09_shopping_cart/providers/favorite_provider.dart';
+import 'package:work10_shopping_cart/models/product.dart';
+import 'package:work10_shopping_cart/providers/cart_provider.dart';
+import 'package:work10_shopping_cart/providers/favorite_provider.dart';
 
 const _p = Product(
   id: 1,
